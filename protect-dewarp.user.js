@@ -52,7 +52,7 @@
 
     const MOUNT_POSITION = 'ceiling';
     const MOUNT_POSITIONS = ['ceiling', 'wall', 'desk'];
-    const LOG_PREFIX = '[GBS Dewarp]';
+    const LOG_PREFIX = '[Protect Dewarp]';
 
     // ==========================================
     // Camera detection
